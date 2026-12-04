@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bella Sparks | Principal Data & Analytics Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="#" class="brand">Bella Sparks</a>
+      <nav class="nav-links">
+        <a href="#projects">Architecture</a>
+        <a href="#stack">Tech Stack</a>
+        <a href="https://github.com/bella-sparks" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Principal Data &amp; Analytics Engineer &bull; Dallas/Fort Worth, TX</p>
+        <h1>Architecting resilient cloud data pipelines and enterprise warehouses.</h1>
+        <p class="hero-summary">
+          I design automated ingestion systems, governed relational schemas, and dimensional Snowflake/dbt models that convert high-volume, fragmented data into executive-ready business intelligence.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">Explore Flagship Systems</a>
+          <a href="https://github.com/bella-sparks" target="_blank" rel="noopener" class="btn btn-secondary">View GitHub Profile</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Flagship Architecture Repositories</h2>
+          <p>Production-grade codebases covering cloud ingestion, data sanitization, relational governance, and dimensional modeling.</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="card">
+            <div class="card-top">
+              <span class="badge">Cloud Ingestion</span>
+              <span class="mono">Python &bull; Boto3 &bull; Parquet</span>
+            </div>
+            <h3>Enterprise Cloud Ingestion Pipeline</h3>
+            <p>
+              Fault-tolerant ingestion framework extracting raw payloads from AWS S3, enforcing schema hygiene and null-value validation, and staging Snappy-compressed Apache Parquet files for Snowflake and PostgreSQL.
+            </p>
+            <a href="https://github.com/bella-sparks/aws-s3-snowflake-analytics-pipeline" target="_blank" rel="noopener" class="card-link">
+              Inspect Repository &rarr;
+            </a>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <span class="badge">Data Hygiene</span>
+              <span class="mono">Python &bull; Base SAS &bull; ETL</span>
+            </div>
+            <h3>Web Scraping &amp; Sanitization Engine</h3>
+            <p>
+              Automated extraction and cleansing pipeline combining Python (BeautifulSoup, Pandas) and Base SAS to normalize unstructured HTML/JSON web feeds into validated, audit-ready relational tables.
+            </p>
+            <a href="https://github.com/bella-sparks/sas-python-web-scraper" target="_blank" rel="noopener" class="card-link">
+              Inspect Repository &rarr;
+            </a>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <span class="badge">Database Design</span>
+              <span class="mono">PostgreSQL &bull; DDL/DML &bull; Indexing</span>
+            </div>
+            <h3>Cloud Relational Database &amp; ERD Architecture</h3>
+            <p>
+              Normalized PostgreSQL schema architecture engineered with strict referential integrity, composite B-tree indexing strategies, and isolated audit metadata tables for enterprise lineage tracking.
+            </p>
+            <a href="https://github.com/bella-sparks/cloud-video-store-erd" target="_blank" rel="noopener" class="card-link">
+              Inspect Repository &rarr;
+            </a>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <span class="badge">Data Warehousing</span>
+              <span class="mono">Snowflake &bull; dbt Core &bull; YAML</span>
+            </div>
+            <h3>Enterprise Cloud Data Warehouse</h3>
+            <p>
+              Multi-layer Snowflake and dbt warehouse transforming raw staging feeds into incremental star-schema facts and dimensions with automated uniqueness, nullability, and rate-spread data quality tests.
+            </p>
+            <a href="https://github.com/bella-sparks/snowflake-dbt-enterprise-warehouse" target="_blank" rel="noopener" class="card-link">
+              Inspect Repository &rarr;
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="stack" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Core Technical Stack</h2>
+          <p>End-to-end engineering capabilities across cloud infrastructure, transformation, and governance.</p>
+        </div>
+
+        <div class="stack-grid">
+          <div class="stack-group">
+            <h3>Cloud &amp; Warehousing</h3>
+            <ul>
+              <li>Snowflake (Clustering, Stages, Snowpipe)</li>
+              <li>AWS (S3, Redshift, CloudWatch, IAM)</li>
+              <li>PostgreSQL (DDL/DML, Query Tuning)</li>
+            </ul>
+          </div>
+
+          <div class="stack-group">
+            <h3>Pipelines &amp; Transformation</h3>
+            <ul>
+              <li>dbt Core (Incremental Models, Tests)</li>
+              <li>Python (Pandas, Boto3, PyArrow, Playwright)</li>
+              <li>Base SAS &amp; Enterprise SQL</li>
+            </ul>
+          </div>
+
+          <div class="stack-group">
+            <h3>Architecture &amp; Governance</h3>
+            <ul>
+              <li>Star Schema &amp; Dimensional Modeling</li>
+              <li>Apache Parquet Columnar Optimization</li>
+              <li>Automated Data Auditing &amp; Lineage</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Bella Sparks. Engineered for high-reliability cloud data systems.</p>
+      <a href="https://github.com/bella-sparks" target="_blank" rel="noopener">github.com/bella-sparks</a>
+    </div>
+  </footer>
+</body>
+</html>
