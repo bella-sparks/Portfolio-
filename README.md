@@ -23,5 +23,3 @@ Welcome to my executive architecture portfolio. This repository hosts the source
 * **Cloud & Data Warehousing:** Snowflake, AWS (S3, Redshift, CloudWatch), PostgreSQL
 * **Data Transformation & Modeling:** dbt Core, Star Schema / Dimensional Modeling, SQL (DDL/DML, Window Functions)
 * **Automation & Engineering:** Python (Pandas, Boto3, BeautifulSoup, PyArrow), Base SAS, Git / CI/CD
-
-Executive Data &amp; Cloud Engineering Portfolio
